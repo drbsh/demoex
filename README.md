@@ -15,4 +15,4 @@ Windows: ``python -m venv venv && .\venv\Scripts\activate && pip3 install -r req
 БД: ``python -m module1``<br/><br/>
 ДЕСКТОП: ``python -m module2.app``
 
-<strong>ВНИМАНИЕ: в файле module1 введите корректные настройки БД</strong>
+<strong>ВНИМАНИЕ: в файле module1 введите корректные настройки БД</strong># demoex
